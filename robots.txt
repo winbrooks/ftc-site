@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://fearthecowboyusa.com/sitemap.xml
